@@ -1,15 +1,16 @@
-# Skill /funil-ilustrado
+# Funnel Sales · skill /funnel-sales
 
-Pensa o funil de vendas inteiro do seu infoproduto e entrega tudo pronto:
+Pensa o funil de vendas inteiro do seu infoproduto com uma **mesa de copywriters** e entrega tudo pronto:
 
 - **Estratégia** (`FUNIL.md`): jornada da compradora, promessa, grande ideia, mecanismo, produto de cada etapa (2 entradas, order bump, até 3 upsells com downsell cada, recorrência) com o *porquê* de cada um, conta de valor médio e de quanto pode pagar por venda no anúncio, metas e traqueamento.
-- **Copys** (`copys/`): anúncios, retargeting, checkout, upsells, downsells, obrigado, recuperação de Pix e e-mails, escritas por 3 copywriters em paralelo.
+- **Mesa de copywriters:** o funil é pensado e revisado por 10 lentes inspiradas nos métodos públicos de Russell Brunson (que comanda a estrutura do funil), Jon Benson (VSL), Eugene Schwartz, Alex Hormozi, Todd Brown, Gary Halbert, Dan Kennedy, Claude Hopkins, Stefan Georgi, Joseph Sugarman e André Chaperon.
+- **Copys** (`copys/`): anúncios, retargeting, checkout, upsells, downsells, obrigado, recuperação de Pix e e-mails, escritas por 3 copywriters em paralelo, cada um com suas lentes, e revisadas por um 4º agente; roteiro de VSL quando o funil pedir.
 - **Mapa ilustrado** (`funil-mapa/`): estilo Funnelytics, grátis, roda no navegador. Arraste as etapas para organizar, arraste o fundo para andar. Setas verdes = comprou, vermelhas = não comprou. Sai também uma imagem `funil.png` para mandar ou colar no Miro/Canva.
 
 ## Instalar (Claude Code)
 
-1. Baixe este repositório (botão **Code → Download ZIP**) e coloque a pasta, com o nome `funil-ilustrado`, em `~/.claude/skills/` (no Windows: `C:\Users\<você>\.claude\skills\`). Ou: `git clone https://github.com/mandarrari-del/funil-ilustrado ~/.claude/skills/funil-ilustrado`
-2. Abra o Claude Code numa pasta do seu projeto e digite `/funil-ilustrado`, ou peça "monta o funil do meu produto".
+1. `git clone https://github.com/mandarrari-del/funnel-sales ~/.claude/skills/funnel-sales` (ou **Code → Download ZIP** e coloque a pasta, com o nome `funnel-sales`, em `~/.claude/skills/`; no Windows: `C:\Users\<você>\.claude\skills\`).
+2. Abra o Claude Code numa pasta do seu projeto e digite `/funnel-sales`, ou peça "monta o funil do meu produto".
 
 Precisa de: Claude Code, Python 3 e, para a imagem PNG, Google Chrome, Chromium ou Edge.
 
@@ -20,7 +21,7 @@ Diga o produto, o preço de entrada, de onde vem o tráfego e qual plataforma de
 Para só redesenhar o mapa depois de mudar algo no `funil.json`:
 
 ```bash
-python3 ~/.claude/skills/funil-ilustrado/scripts/montar_mapa.py funil-mapa/funil.json funil-mapa --abrir
+python3 ~/.claude/skills/funnel-sales/scripts/montar_mapa.py funil-mapa/funil.json funil-mapa --abrir
 ```
 
 ## O que tem na pasta
@@ -29,6 +30,7 @@ python3 ~/.claude/skills/funil-ilustrado/scripts/montar_mapa.py funil-mapa/funil
 |---|---|
 | `SKILL.md` | o passo a passo que o Claude segue |
 | `referencias/pensar-produtos.md` | o raciocínio para criar o produto de cada etapa |
+| `referencias/mesa-de-copywriters.md` | as 10 lentes (Brunson, Benson, Schwartz, Hormozi...) e o roteiro de VSL |
 | `referencias/raciocinio.md` | formatos de funil, escada de preços, conta, bloco de página, traqueamento |
 | `referencias/copywriters.md` | briefing e pedidos para os 3 copywriters |
 | `referencias/formato-funil-json.md` | como descrever o mapa |
@@ -39,3 +41,7 @@ python3 ~/.claude/skills/funil-ilustrado/scripts/montar_mapa.py funil-mapa/funil
 ## Regras que a skill segue
 
 Sem promessa de renda, cura ou resultado garantido; sem depoimento ou número de alunos inventado; sem escassez falsa; "não, obrigada" honesto nos upsells. Os valores de conversão e o valor médio são estimativas de mercado, para trocar pelos números reais.
+
+## Aviso sobre os nomes
+
+Os copywriters citados não têm relação com esta skill e não a endossam. A mesa resume, com palavras próprias, ideias que eles tornaram públicas em livros, cursos e palestras. A skill não imita a voz deles e não copia seus textos.

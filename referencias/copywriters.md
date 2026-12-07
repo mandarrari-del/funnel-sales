@@ -58,3 +58,15 @@ Comece cada prompt com: "Você é um copywriter de resposta direta brasileiro, e
 grep -nE "—|fatur|ganhe|lucre|renda|vagas|só hoje|últimas" copys/0*.md
 ```
 Corrija o que aparecer (menções que explicam a regra estão ok) e liste os espaços em aberto, como [NÚMERO DO SUPORTE].
+
+## Lentes por agente
+
+Acrescente ao prompt de cada agente: "Aplique as lentes <nomes> descritas em <pasta-da-skill>/referencias/mesa-de-copywriters.md (leia as seções delas e responda às perguntas de cada lente antes de escrever). Aplique os métodos; não se apresente como essas pessoas nem copie textos delas."
+
+- Agente 1 (anúncios): Brunson, Schwartz, Halbert.
+- Agente 2 (página, bump, upsells, obrigado): Benson, Hormozi, Brunson, Sugarman. **Se o funil tiver VSL**, ele também escreve `copys/04-vsl.md` com os 12 blocos da lente Benson, com a pilha de Brunson no fechamento, marcação de tempo estimado por bloco e texto pronto para virar slides (uma frase curta por tela).
+- Agente 3 (recuperação, e-mails, recorrência): Kennedy, Brunson (e-mails em série), Chaperon, Hopkins.
+
+## Prompt do 4º agente · revisor da mesa
+
+"Você é o revisor de uma mesa de copywriters. Leia <projeto>/FUNIL.md, todos os arquivos em <projeto>/copys/ e <pasta-da-skill>/referencias/mesa-de-copywriters.md. Para cada uma das 10 lentes, responda às perguntas dela sobre este funil e aponte os 1 a 3 problemas mais importantes, com a mudança concreta (arquivo, trecho atual, trecho sugerido). Dê prioridade na ordem 'Como a mesa decide'. Nunca sugira promessa de renda, prova inventada ou escassez falsa. Não altere arquivos. Responda só com a tabela Lente · Problema · Mudança sugerida e, no fim, as 5 mudanças que mais aumentam a conversão."
