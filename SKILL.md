@@ -38,7 +38,7 @@ Se preço e tráfego brigam (ticket alto com checkout direto em tráfego frio), 
 
 Lance a **rodada 1 (pensar)** de `squad-no-funil.md`: Schwartz (diagnóstico), Brunson (estrutura), Todd Brown + Benson (ideia e mecanismo), Kennedy + Sugarman (ofertas), em paralelo. Enquanto trabalham, leia `referencias/mesa-de-copywriters.md` (resumo rápido das lentes). Com as respostas, feche a **fórmula secreta**: quem é o cliente dos sonhos, onde ele já está, qual isca o atrai e qual resultado você entrega em cada degrau. Depois escolha o **tipo de funil** pela tabela 6.10 da lente Brunson, conferindo com a tabela abaixo.
 
-Escolha um e adapte; não invente formato novo para oferta comum. Low ticket com tráfego frio = **oferta direta + order bump + upsells pós-compra**. Detalhes em `referencias/raciocinio.md` (tabela de formatos).
+Os 10 funis clássicos (estilo ClickFunnels: isca digital, oferta de entrada, livro grátis + frete, VSL, webinário, lançamento, desafio, aplicação, quiz, assinatura) estão em `referencias/funis-clickfunnels.md`, cada um com mapa pronto em `modelos-funil/`. Comece pelo modelo do formato escolhido. Escolha um e adapte; não invente formato novo para oferta comum. Low ticket com tráfego frio = **oferta direta + order bump + upsells pós-compra**. Detalhes em `referencias/raciocinio.md` (tabela de formatos).
 
 ## 3. Jornada da compradora, virada e mecanismo
 

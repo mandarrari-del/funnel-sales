@@ -30,6 +30,9 @@ python3 ~/.claude/skills/funnel-sales/scripts/montar_mapa.py funil-mapa/funil.js
 |---|---|
 | `SKILL.md` | o passo a passo que o Claude segue |
 | `referencias/pensar-produtos.md` | o raciocínio para criar o produto de cada etapa |
+| `referencias/funis-clickfunnels.md` | os 10 funis clássicos (estilo ClickFunnels) e quando usar cada um |
+| `modelos-funil/` | mapa pronto de cada funil clássico (JSON + mapa animado + PNG) |
+| `scripts/gerar_modelos.py` | gera de novo os 10 mapas-modelo |
 | `squad-copy/` | os 22 copywriters + Copy Chief, tarefas, frameworks e checklist (MIT, Synkra AIOS) |
 | `referencias/squad-no-funil.md` | qual copywriter entra em cada etapa, em 3 rodadas, com o prompt pronto |
 | `referencias/mesa-de-copywriters.md` | as 10 lentes (Brunson, Benson, Schwartz, Hormozi...) e o roteiro de VSL |
@@ -46,4 +49,4 @@ Sem promessa de renda, cura ou resultado garantido; sem depoimento ou número de
 
 ## Aviso sobre os nomes
 
-Os copywriters citados não têm relação com esta skill e não a endossam. A pasta `squad-copy/` é o copy-squad da Synkra AIOS, redistribuído sob a licença MIT (ver `squad-copy/LICENSE`). A mesa resume, com palavras próprias, ideias que eles tornaram públicas em livros, cursos e palestras. A skill não imita a voz deles e não copia seus textos.
+A ClickFunnels também não tem relação com esta skill: usamos só a estrutura pública dos funis. Os copywriters citados não têm relação com esta skill e não a endossam. A pasta `squad-copy/` é o copy-squad da Synkra AIOS, redistribuído sob a licença MIT (ver `squad-copy/LICENSE`). A mesa resume, com palavras próprias, ideias que eles tornaram públicas em livros, cursos e palestras. A skill não imita a voz deles e não copia seus textos.

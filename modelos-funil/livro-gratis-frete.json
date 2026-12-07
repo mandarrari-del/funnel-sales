@@ -1,0 +1,210 @@
+{
+ "id": "modelo-livro-gratis-frete",
+ "titulo": "Funil de livro grátis + frete",
+ "sobretitulo": "Modelo de funil · Funnel Sales",
+ "subtitulo": "O livro (físico ou e-book barato) atrai o comprador; o lucro vem do bump e dos upsells.",
+ "cor": "#4F7CFF",
+ "cor_escura": "#1B3A99",
+ "largura": 2500,
+ "altura": 1000,
+ "kpis": [
+  [
+   "Entrada",
+   "grátis + frete / R$ 7 a 17"
+  ],
+  [
+   "Bump",
+   "audiolivro / resumo"
+  ],
+  [
+   "Lucro",
+   "nos upsells"
+  ]
+ ],
+ "rodape": "Modelo genérico. Preços e taxas são exemplos de mercado, não promessa: troque pelos números do seu produto.",
+ "etapas": [
+  {
+   "id": "fb",
+   "t": "c",
+   "x": 150,
+   "y": 440,
+   "ic": "fb",
+   "nome": "Anúncio",
+   "desc": "mostra o livro na mão"
+  },
+  {
+   "id": "ig",
+   "t": "c",
+   "x": 150,
+   "y": 690,
+   "ic": "ig",
+   "nome": "Orgânico",
+   "desc": ""
+  },
+  {
+   "id": "lp",
+   "t": "p",
+   "x": 420,
+   "y": 520,
+   "k": "lp",
+   "nome": "Página do livro",
+   "desc": "“pague só o frete”",
+   "preco": [
+    "R$ 14,90"
+   ],
+   "cta": "QUERO MEU LIVRO",
+   "rosa": 1
+  },
+  {
+   "id": "ck",
+   "t": "p",
+   "x": 720,
+   "y": 520,
+   "k": "ck",
+   "nome": "Checkout",
+   "desc": "endereço + pagamento",
+   "preco": [
+    "R$ 14,90"
+   ],
+   "cta": "PAGAR",
+   "tag": "+ audiolivro R$ 17"
+  },
+  {
+   "id": "compra",
+   "t": "a",
+   "x": 960,
+   "y": 520,
+   "ic": "din",
+   "c": "#20B26B",
+   "nome": "Comprou"
+  },
+  {
+   "id": "up1",
+   "t": "p",
+   "x": 1250,
+   "y": 440,
+   "k": "up",
+   "nome": "Curso em vídeo do livro",
+   "desc": "",
+   "preco": [
+    "R$ 97"
+   ],
+   "num": "Upsell 1",
+   "cta": "SIM"
+  },
+  {
+   "id": "down1",
+   "t": "p",
+   "x": 1250,
+   "y": 800,
+   "k": "down",
+   "nome": "Só as planilhas",
+   "desc": "",
+   "preco": [
+    "R$ 37"
+   ],
+   "num": "Downsell 1",
+   "cta": "QUERO"
+  },
+  {
+   "id": "up2",
+   "t": "p",
+   "x": 1600,
+   "y": 440,
+   "k": "up",
+   "nome": "Mentoria em grupo / clube",
+   "desc": "",
+   "preco": [
+    "R$ 47/mês"
+   ],
+   "num": "Upsell 2",
+   "cta": "SIM"
+  },
+  {
+   "id": "obg",
+   "t": "p",
+   "x": 1950,
+   "y": 520,
+   "k": "obg",
+   "nome": "Obrigado",
+   "desc": "prazo de entrega + bônus digital",
+   "cta": "ACESSAR"
+  },
+  {
+   "id": "mail",
+   "t": "c",
+   "x": 2250,
+   "y": 520,
+   "ic": "mail",
+   "nome": "E-mails",
+   "desc": "enquanto o livro chega"
+  }
+ ],
+ "setas": [
+  [
+   "fb",
+   "lp"
+  ],
+  [
+   "ig",
+   "lp"
+  ],
+  [
+   "lp",
+   "ck"
+  ],
+  [
+   "ck",
+   "compra",
+   "+ R$ 14,90",
+   "v"
+  ],
+  [
+   "compra",
+   "up1"
+  ],
+  [
+   "up1",
+   "up2",
+   "+ R$ 97",
+   "v"
+  ],
+  [
+   "up1",
+   "down1",
+   "",
+   "n"
+  ],
+  [
+   "down1",
+   "up2",
+   "+ R$ 37",
+   "v",
+   -12
+  ],
+  [
+   "down1",
+   "up2",
+   "",
+   "n",
+   12
+  ],
+  [
+   "up2",
+   "obg",
+   "+ R$ 47/mês",
+   "v"
+  ],
+  [
+   "up2",
+   "obg",
+   "",
+   "n",
+   20
+  ],
+  [
+   "obg",
+   "mail"
+  ]
+ ]
+}

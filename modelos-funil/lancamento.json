@@ -1,0 +1,194 @@
+{
+ "id": "modelo-lancamento",
+ "titulo": "Funil de lançamento (3 vídeos + carrinho aberto)",
+ "sobretitulo": "Modelo de funil · Funnel Sales",
+ "subtitulo": "Captura → 3 conteúdos de valor → carrinho aberto por poucos dias → fechamento.",
+ "cor": "#4F7CFF",
+ "cor_escura": "#1B3A99",
+ "largura": 2700,
+ "altura": 950,
+ "kpis": [
+  [
+   "Captura",
+   "lista do lançamento"
+  ],
+  [
+   "Carrinho",
+   "4 a 7 dias"
+  ],
+  [
+   "Venda",
+   "1 a 5% da lista"
+  ]
+ ],
+ "rodape": "Modelo genérico. Preços e taxas são exemplos de mercado, não promessa: troque pelos números do seu produto.",
+ "etapas": [
+  {
+   "id": "fb",
+   "t": "c",
+   "x": 150,
+   "y": 420,
+   "ic": "fb",
+   "nome": "Anúncio",
+   "desc": ""
+  },
+  {
+   "id": "ig",
+   "t": "c",
+   "x": 150,
+   "y": 660,
+   "ic": "ig",
+   "nome": "Orgânico",
+   "desc": ""
+  },
+  {
+   "id": "cap",
+   "t": "p",
+   "x": 420,
+   "y": 520,
+   "k": "lp",
+   "nome": "Captura",
+   "desc": "acesso aos 3 vídeos",
+   "cta": "QUERO ACESSO",
+   "rosa": 1
+  },
+  {
+   "id": "v1",
+   "t": "p",
+   "x": 720,
+   "y": 520,
+   "k": "lp",
+   "nome": "Vídeo 1",
+   "desc": "oportunidade",
+   "cta": "QUERO"
+  },
+  {
+   "id": "v2",
+   "t": "p",
+   "x": 1000,
+   "y": 520,
+   "k": "lp",
+   "nome": "Vídeo 2",
+   "desc": "transformação",
+   "cta": "QUERO"
+  },
+  {
+   "id": "v3",
+   "t": "p",
+   "x": 1280,
+   "y": 520,
+   "k": "lp",
+   "nome": "Vídeo 3",
+   "desc": "experiência + anúncio da oferta",
+   "cta": "QUERO"
+  },
+  {
+   "id": "lp",
+   "t": "p",
+   "x": 1580,
+   "y": 520,
+   "k": "lp",
+   "nome": "Página de vendas",
+   "desc": "carrinho aberto",
+   "preco": [
+    "R$ 997"
+   ],
+   "cta": "QUERO ENTRAR",
+   "rosa": 1
+  },
+  {
+   "id": "ck",
+   "t": "p",
+   "x": 1880,
+   "y": 520,
+   "k": "ck",
+   "nome": "Checkout",
+   "desc": "",
+   "preco": [
+    "R$ 997"
+   ],
+   "cta": "PAGAR",
+   "tag": "12x"
+  },
+  {
+   "id": "compra",
+   "t": "a",
+   "x": 2120,
+   "y": 520,
+   "ic": "din",
+   "c": "#20B26B",
+   "nome": "Comprou"
+  },
+  {
+   "id": "obg",
+   "t": "p",
+   "x": 2400,
+   "y": 520,
+   "k": "obg",
+   "nome": "Obrigado",
+   "desc": "",
+   "cta": "ACESSAR"
+  },
+  {
+   "id": "mail",
+   "t": "c",
+   "x": 1580,
+   "y": 820,
+   "ic": "mail",
+   "nome": "E-mails de carrinho",
+   "desc": "abertura, prova, FAQ, último dia"
+  }
+ ],
+ "setas": [
+  [
+   "fb",
+   "cap"
+  ],
+  [
+   "ig",
+   "cap"
+  ],
+  [
+   "cap",
+   "v1"
+  ],
+  [
+   "v1",
+   "v2"
+  ],
+  [
+   "v2",
+   "v3"
+  ],
+  [
+   "v3",
+   "lp"
+  ],
+  [
+   "lp",
+   "ck"
+  ],
+  [
+   "ck",
+   "compra",
+   "+ R$ 997",
+   "v"
+  ],
+  [
+   "compra",
+   "obg"
+  ],
+  [
+   "lp",
+   "mail",
+   "",
+   "n"
+  ],
+  [
+   "mail",
+   "lp",
+   "volta",
+   "d"
+  ]
+ ]
+}

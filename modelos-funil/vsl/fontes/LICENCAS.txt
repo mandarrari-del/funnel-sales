@@ -1,0 +1,2 @@
+Hubot Sans (GitHub) e Inter (Rasmus Andersson) são distribuídas sob a SIL Open Font License 1.1.
+https://openfontlicense.org — podem ser usadas, embutidas e redistribuídas livremente junto com este pacote.

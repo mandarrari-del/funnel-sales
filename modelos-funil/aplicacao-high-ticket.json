@@ -1,0 +1,170 @@
+{
+ "id": "modelo-aplicacao-high-ticket",
+ "titulo": "Funil de aplicação (high ticket)",
+ "sobretitulo": "Modelo de funil · Funnel Sales",
+ "subtitulo": "Conteúdo que qualifica → formulário → agenda → ligação de venda. Para R$ 2 mil ou mais.",
+ "cor": "#4F7CFF",
+ "cor_escura": "#1B3A99",
+ "largura": 2400,
+ "altura": 950,
+ "kpis": [
+  [
+   "Aplicações",
+   "qualidade > quantidade"
+  ],
+  [
+   "Comparecimento",
+   "60 a 80%"
+  ],
+  [
+   "Fechamento",
+   "15 a 30% das calls"
+  ]
+ ],
+ "rodape": "Modelo genérico. Preços e taxas são exemplos de mercado, não promessa: troque pelos números do seu produto.",
+ "etapas": [
+  {
+   "id": "fb",
+   "t": "c",
+   "x": 150,
+   "y": 440,
+   "ic": "fb",
+   "nome": "Anúncio / conteúdo",
+   "desc": ""
+  },
+  {
+   "id": "ig",
+   "t": "c",
+   "x": 150,
+   "y": 690,
+   "ic": "ig",
+   "nome": "Orgânico / indicação",
+   "desc": ""
+  },
+  {
+   "id": "vsl",
+   "t": "p",
+   "x": 430,
+   "y": 520,
+   "k": "lp",
+   "nome": "VSL ou aula",
+   "desc": "explica para quem é e para quem não é",
+   "cta": "QUERO APLICAR",
+   "rosa": 1
+  },
+  {
+   "id": "form",
+   "t": "p",
+   "x": 730,
+   "y": 520,
+   "k": "lp",
+   "nome": "Formulário",
+   "desc": "5 a 8 perguntas de qualificação",
+   "cta": "QUERO"
+  },
+  {
+   "id": "ok",
+   "t": "a",
+   "x": 960,
+   "y": 520,
+   "ic": "seta",
+   "c": "#8B5CF6",
+   "nome": "Qualificado?"
+  },
+  {
+   "id": "ag",
+   "t": "p",
+   "x": 1200,
+   "y": 420,
+   "k": "ck",
+   "nome": "Agenda",
+   "desc": "escolhe o horário",
+   "cta": "PAGAR"
+  },
+  {
+   "id": "conf",
+   "t": "p",
+   "x": 1480,
+   "y": 420,
+   "k": "obg",
+   "nome": "Confirmação",
+   "desc": "vídeo de preparo + lembretes",
+   "cta": "ACESSAR"
+  },
+  {
+   "id": "call",
+   "t": "c",
+   "x": 1760,
+   "y": 420,
+   "ic": "wa",
+   "nome": "Ligação de venda",
+   "desc": "diagnóstico → proposta"
+  },
+  {
+   "id": "venda",
+   "t": "a",
+   "x": 2000,
+   "y": 420,
+   "ic": "din",
+   "c": "#20B26B",
+   "nome": "Fechou"
+  },
+  {
+   "id": "nq",
+   "t": "p",
+   "x": 1200,
+   "y": 780,
+   "k": "down",
+   "nome": "Não qualificado",
+   "desc": "oferta menor ou conteúdo",
+   "preco": [
+    "R$ 97"
+   ],
+   "cta": "QUERO ESSE"
+  }
+ ],
+ "setas": [
+  [
+   "fb",
+   "vsl"
+  ],
+  [
+   "ig",
+   "vsl"
+  ],
+  [
+   "vsl",
+   "form"
+  ],
+  [
+   "form",
+   "ok"
+  ],
+  [
+   "ok",
+   "ag",
+   "sim",
+   "v"
+  ],
+  [
+   "ok",
+   "nq",
+   "",
+   "n"
+  ],
+  [
+   "ag",
+   "conf"
+  ],
+  [
+   "conf",
+   "call"
+  ],
+  [
+   "call",
+   "venda",
+   "+ R$ 3.000",
+   "v"
+  ]
+ ]
+}

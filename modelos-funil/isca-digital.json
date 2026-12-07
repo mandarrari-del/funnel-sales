@@ -1,0 +1,188 @@
+{
+ "id": "modelo-isca-digital",
+ "titulo": "Funil de isca digital",
+ "sobretitulo": "Modelo de funil · Funnel Sales",
+ "subtitulo": "Página de captura → entrega da isca → sequência de e-mails → oferta. Para público frio que ainda não confia em você.",
+ "cor": "#4F7CFF",
+ "cor_escura": "#1B3A99",
+ "largura": 2400,
+ "altura": 1000,
+ "kpis": [
+  [
+   "Captura",
+   "20 a 40% da página"
+  ],
+  [
+   "Venda na sequência",
+   "1 a 3% dos leads"
+  ],
+  [
+   "Custo",
+   "CPL ÷ conversão = CPA"
+  ]
+ ],
+ "rodape": "Modelo genérico. Preços e taxas são exemplos de mercado, não promessa: troque pelos números do seu produto.",
+ "etapas": [
+  {
+   "id": "fb",
+   "t": "c",
+   "x": 150,
+   "y": 420,
+   "ic": "fb",
+   "nome": "Anúncio",
+   "desc": "promete a isca, não o produto"
+  },
+  {
+   "id": "ig",
+   "t": "c",
+   "x": 150,
+   "y": 680,
+   "ic": "ig",
+   "nome": "Orgânico",
+   "desc": "link na bio / comente"
+  },
+  {
+   "id": "cap",
+   "t": "p",
+   "x": 450,
+   "y": 520,
+   "k": "lp",
+   "nome": "Página de captura",
+   "desc": "título + 3 bullets + nome e e-mail",
+   "cta": "QUERO GRÁTIS",
+   "rosa": 1
+  },
+  {
+   "id": "lead",
+   "t": "a",
+   "x": 680,
+   "y": 520,
+   "ic": "seta",
+   "c": "#8B5CF6",
+   "nome": "Virou lead"
+  },
+  {
+   "id": "obg",
+   "t": "p",
+   "x": 900,
+   "y": 520,
+   "k": "obg",
+   "nome": "Obrigado + entrega",
+   "desc": "entrega a isca e oferece algo barato",
+   "cta": "ACESSAR",
+   "tag": "+ oferta relâmpago"
+  },
+  {
+   "id": "mail",
+   "t": "c",
+   "x": 1180,
+   "y": 300,
+   "ic": "mail",
+   "nome": "Sequência de 5 e-mails",
+   "desc": "novela: história, virada, prova, oferta, prazo"
+  },
+  {
+   "id": "lp",
+   "t": "p",
+   "x": 1500,
+   "y": 520,
+   "k": "lp",
+   "nome": "Página de vendas",
+   "desc": "produto principal",
+   "preco": [
+    "R$ 97"
+   ],
+   "cta": "QUERO",
+   "rosa": 1
+  },
+  {
+   "id": "clique",
+   "t": "a",
+   "x": 1720,
+   "y": 520,
+   "ic": "seta",
+   "c": "#8B5CF6",
+   "nome": "Clique"
+  },
+  {
+   "id": "ck",
+   "t": "p",
+   "x": 1920,
+   "y": 520,
+   "k": "ck",
+   "nome": "Checkout",
+   "desc": "Pix e cartão",
+   "preco": [
+    "R$ 97"
+   ],
+   "cta": "PAGAR",
+   "tag": "+ bump"
+  },
+  {
+   "id": "compra",
+   "t": "a",
+   "x": 2160,
+   "y": 520,
+   "ic": "din",
+   "c": "#20B26B",
+   "nome": "Comprou"
+  },
+  {
+   "id": "ret",
+   "t": "c",
+   "x": 1180,
+   "y": 800,
+   "ic": "ret",
+   "nome": "Retargeting",
+   "desc": "quem pegou a isca e não comprou"
+  }
+ ],
+ "setas": [
+  [
+   "fb",
+   "cap"
+  ],
+  [
+   "ig",
+   "cap"
+  ],
+  [
+   "cap",
+   "lead"
+  ],
+  [
+   "lead",
+   "obg"
+  ],
+  [
+   "obg",
+   "mail"
+  ],
+  [
+   "obg",
+   "ret"
+  ],
+  [
+   "mail",
+   "lp"
+  ],
+  [
+   "ret",
+   "lp"
+  ],
+  [
+   "lp",
+   "clique"
+  ],
+  [
+   "clique",
+   "ck"
+  ],
+  [
+   "ck",
+   "compra",
+   "+ R$ 97",
+   "v"
+  ]
+ ]
+}

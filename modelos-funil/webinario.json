@@ -1,0 +1,204 @@
+{
+ "id": "modelo-webinario",
+ "titulo": "Funil de webinário (aula ao vivo)",
+ "sobretitulo": "Modelo de funil · Funnel Sales",
+ "subtitulo": "Inscrição → aquecimento → aula que quebra 3 crenças → oferta empilhada → replay com prazo.",
+ "cor": "#4F7CFF",
+ "cor_escura": "#1B3A99",
+ "largura": 2700,
+ "altura": 1000,
+ "kpis": [
+  [
+   "Inscrição",
+   "25 a 45% da página"
+  ],
+  [
+   "Presença ao vivo",
+   "20 a 35%"
+  ],
+  [
+   "Venda",
+   "5 a 15% de quem assiste"
+  ]
+ ],
+ "rodape": "Modelo genérico. Preços e taxas são exemplos de mercado, não promessa: troque pelos números do seu produto.",
+ "etapas": [
+  {
+   "id": "fb",
+   "t": "c",
+   "x": 150,
+   "y": 440,
+   "ic": "fb",
+   "nome": "Anúncio",
+   "desc": ""
+  },
+  {
+   "id": "ig",
+   "t": "c",
+   "x": 150,
+   "y": 690,
+   "ic": "ig",
+   "nome": "Orgânico / lista",
+   "desc": ""
+  },
+  {
+   "id": "insc",
+   "t": "p",
+   "x": 430,
+   "y": 520,
+   "k": "lp",
+   "nome": "Página de inscrição",
+   "desc": "título da aula + data",
+   "cta": "QUERO ME INSCREVER",
+   "rosa": 1
+  },
+  {
+   "id": "obg1",
+   "t": "p",
+   "x": 720,
+   "y": 520,
+   "k": "obg",
+   "nome": "Obrigado + aquecimento",
+   "desc": "vídeo curto + grupo + calendário",
+   "cta": "ACESSAR"
+  },
+  {
+   "id": "lemb",
+   "t": "c",
+   "x": 990,
+   "y": 300,
+   "ic": "wa",
+   "nome": "Lembretes",
+   "desc": "e-mail e WhatsApp: 1 dia, 1 h, ao vivo"
+  },
+  {
+   "id": "aula",
+   "t": "p",
+   "x": 1260,
+   "y": 520,
+   "k": "lp",
+   "nome": "Aula ao vivo",
+   "desc": "1 grande ideia, 3 segredos, pilha da oferta",
+   "cta": "GARANTIR VAGA",
+   "rosa": 1
+  },
+  {
+   "id": "ck",
+   "t": "p",
+   "x": 1560,
+   "y": 520,
+   "k": "ck",
+   "nome": "Checkout",
+   "desc": "",
+   "preco": [
+    "R$ 497"
+   ],
+   "cta": "PAGAR",
+   "tag": "+ bônus de quem decide na aula"
+  },
+  {
+   "id": "compra",
+   "t": "a",
+   "x": 1800,
+   "y": 520,
+   "ic": "din",
+   "c": "#20B26B",
+   "nome": "Comprou"
+  },
+  {
+   "id": "obg",
+   "t": "p",
+   "x": 2080,
+   "y": 520,
+   "k": "obg",
+   "nome": "Obrigado / boas-vindas",
+   "desc": "",
+   "cta": "ACESSAR"
+  },
+  {
+   "id": "rep",
+   "t": "p",
+   "x": 1260,
+   "y": 840,
+   "k": "lp",
+   "nome": "Replay (48 h)",
+   "desc": "mesma oferta, prazo real",
+   "cta": "QUERO"
+  },
+  {
+   "id": "mail",
+   "t": "c",
+   "x": 1560,
+   "y": 840,
+   "ic": "mail",
+   "nome": "Sequência de fechamento",
+   "desc": "perguntas, prova, último dia"
+  },
+  {
+   "id": "mem",
+   "t": "p",
+   "x": 2380,
+   "y": 520,
+   "k": "mem",
+   "nome": "Área de membros",
+   "desc": "",
+   "cta": "ENTRAR"
+  }
+ ],
+ "setas": [
+  [
+   "fb",
+   "insc"
+  ],
+  [
+   "ig",
+   "insc"
+  ],
+  [
+   "insc",
+   "obg1"
+  ],
+  [
+   "obg1",
+   "lemb"
+  ],
+  [
+   "lemb",
+   "aula"
+  ],
+  [
+   "aula",
+   "ck"
+  ],
+  [
+   "ck",
+   "compra",
+   "+ R$ 497",
+   "v"
+  ],
+  [
+   "compra",
+   "obg"
+  ],
+  [
+   "obg",
+   "mem"
+  ],
+  [
+   "aula",
+   "rep",
+   "",
+   "n"
+  ],
+  [
+   "rep",
+   "mail"
+  ],
+  [
+   "mail",
+   "ck",
+   "volta",
+   "d"
+  ]
+ ]
+}

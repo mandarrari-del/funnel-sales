@@ -1,0 +1,208 @@
+{
+ "id": "modelo-desafio",
+ "titulo": "Funil de desafio (5 dias)",
+ "sobretitulo": "Modelo de funil · Funnel Sales",
+ "subtitulo": "Inscrição barata + ingresso VIP → 5 dias de tarefas em grupo → oferta no último dia.",
+ "cor": "#4F7CFF",
+ "cor_escura": "#1B3A99",
+ "largura": 2700,
+ "altura": 1000,
+ "kpis": [
+  [
+   "Inscrição",
+   "R$ 0 a 47"
+  ],
+  [
+   "VIP",
+   "10 a 25% aceitam"
+  ],
+  [
+   "Oferta final",
+   "para quem participou"
+  ]
+ ],
+ "rodape": "Modelo genérico. Preços e taxas são exemplos de mercado, não promessa: troque pelos números do seu produto.",
+ "etapas": [
+  {
+   "id": "fb",
+   "t": "c",
+   "x": 150,
+   "y": 440,
+   "ic": "fb",
+   "nome": "Anúncio",
+   "desc": ""
+  },
+  {
+   "id": "ig",
+   "t": "c",
+   "x": 150,
+   "y": 690,
+   "ic": "ig",
+   "nome": "Orgânico",
+   "desc": ""
+  },
+  {
+   "id": "insc",
+   "t": "p",
+   "x": 430,
+   "y": 520,
+   "k": "lp",
+   "nome": "Inscrição no desafio",
+   "desc": "resultado em 5 dias",
+   "preco": [
+    "R$ 27"
+   ],
+   "cta": "QUERO PARTICIPAR",
+   "rosa": 1
+  },
+  {
+   "id": "compra",
+   "t": "a",
+   "x": 680,
+   "y": 520,
+   "ic": "din",
+   "c": "#20B26B",
+   "nome": "Inscreveu"
+  },
+  {
+   "id": "vip",
+   "t": "p",
+   "x": 940,
+   "y": 420,
+   "k": "up",
+   "nome": "Ingresso VIP",
+   "desc": "gravações + sessão extra",
+   "preco": [
+    "R$ 97"
+   ],
+   "num": "Upsell",
+   "cta": "SIM, QUERO"
+  },
+  {
+   "id": "grupo",
+   "t": "p",
+   "x": 1240,
+   "y": 520,
+   "k": "obg",
+   "nome": "Grupo do desafio",
+   "desc": "WhatsApp / Telegram",
+   "cta": "ACESSAR"
+  },
+  {
+   "id": "dias",
+   "t": "p",
+   "x": 1540,
+   "y": 520,
+   "k": "lp",
+   "nome": "Dias 1 a 5",
+   "desc": "uma tarefa por dia, ao vivo",
+   "cta": "QUERO"
+  },
+  {
+   "id": "of",
+   "t": "p",
+   "x": 1840,
+   "y": 520,
+   "k": "lp",
+   "nome": "Oferta no dia 5",
+   "desc": "próximo passo natural",
+   "preco": [
+    "R$ 997"
+   ],
+   "cta": "QUERO CONTINUAR",
+   "rosa": 1
+  },
+  {
+   "id": "ck",
+   "t": "p",
+   "x": 2120,
+   "y": 520,
+   "k": "ck",
+   "nome": "Checkout",
+   "desc": "",
+   "preco": [
+    "R$ 997"
+   ],
+   "cta": "PAGAR"
+  },
+  {
+   "id": "venda",
+   "t": "a",
+   "x": 2380,
+   "y": 520,
+   "ic": "din",
+   "c": "#20B26B",
+   "nome": "Comprou"
+  },
+  {
+   "id": "mail",
+   "t": "c",
+   "x": 1840,
+   "y": 840,
+   "ic": "mail",
+   "nome": "Fechamento",
+   "desc": "48 h de carrinho"
+  }
+ ],
+ "setas": [
+  [
+   "fb",
+   "insc"
+  ],
+  [
+   "ig",
+   "insc"
+  ],
+  [
+   "insc",
+   "compra"
+  ],
+  [
+   "compra",
+   "vip"
+  ],
+  [
+   "vip",
+   "grupo",
+   "+ R$ 97",
+   "v"
+  ],
+  [
+   "vip",
+   "grupo",
+   "",
+   "n",
+   20
+  ],
+  [
+   "grupo",
+   "dias"
+  ],
+  [
+   "dias",
+   "of"
+  ],
+  [
+   "of",
+   "ck"
+  ],
+  [
+   "ck",
+   "venda",
+   "+ R$ 997",
+   "v"
+  ],
+  [
+   "of",
+   "mail",
+   "",
+   "n"
+  ],
+  [
+   "mail",
+   "ck",
+   "volta",
+   "d"
+  ]
+ ]
+}

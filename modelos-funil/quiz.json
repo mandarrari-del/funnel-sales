@@ -1,0 +1,231 @@
+{
+ "id": "modelo-quiz",
+ "titulo": "Funil de quiz",
+ "sobretitulo": "Modelo de funil · Funnel Sales",
+ "subtitulo": "Perguntas que segmentam → resultado personalizado → oferta que combina com o resultado.",
+ "cor": "#4F7CFF",
+ "cor_escura": "#1B3A99",
+ "largura": 2600,
+ "altura": 1000,
+ "kpis": [
+  [
+   "Início do quiz",
+   "30 a 60% do clique"
+  ],
+  [
+   "Conclusão",
+   "50 a 80%"
+  ],
+  [
+   "Venda",
+   "2 a 6% de quem termina"
+  ]
+ ],
+ "rodape": "Modelo genérico. Preços e taxas são exemplos de mercado, não promessa: troque pelos números do seu produto.",
+ "etapas": [
+  {
+   "id": "fb",
+   "t": "c",
+   "x": 150,
+   "y": 440,
+   "ic": "fb",
+   "nome": "Anúncio",
+   "desc": "pergunta como gancho"
+  },
+  {
+   "id": "ig",
+   "t": "c",
+   "x": 150,
+   "y": 690,
+   "ic": "ig",
+   "nome": "Orgânico",
+   "desc": ""
+  },
+  {
+   "id": "quiz",
+   "t": "p",
+   "x": 440,
+   "y": 520,
+   "k": "lp",
+   "nome": "Quiz (8 a 30 telas)",
+   "desc": "perguntas + telas de prova",
+   "cta": "COMEÇAR",
+   "rosa": 1
+  },
+  {
+   "id": "cap",
+   "t": "p",
+   "x": 740,
+   "y": 520,
+   "k": "lp",
+   "nome": "Captura (opcional)",
+   "desc": "e-mail para ver o resultado",
+   "cta": "QUERO"
+  },
+  {
+   "id": "res",
+   "t": "p",
+   "x": 1020,
+   "y": 520,
+   "k": "lp",
+   "nome": "Resultado + oferta",
+   "desc": "plano feito para o perfil",
+   "preco": [
+    "R$ 37",
+    "r:R$ 67"
+   ],
+   "cta": "QUERO MEU PLANO",
+   "rosa": 1
+  },
+  {
+   "id": "ck",
+   "t": "p",
+   "x": 1320,
+   "y": 520,
+   "k": "ck",
+   "nome": "Checkout",
+   "desc": "3 planos",
+   "cta": "PAGAR",
+   "tag": "+ bump"
+  },
+  {
+   "id": "compra",
+   "t": "a",
+   "x": 1560,
+   "y": 520,
+   "ic": "din",
+   "c": "#20B26B",
+   "nome": "Comprou"
+  },
+  {
+   "id": "up1",
+   "t": "p",
+   "x": 1840,
+   "y": 440,
+   "k": "up",
+   "nome": "Upsell",
+   "desc": "",
+   "preco": [
+    "R$ 47"
+   ],
+   "num": "Upsell 1",
+   "cta": "SIM, QUERO"
+  },
+  {
+   "id": "down1",
+   "t": "p",
+   "x": 1840,
+   "y": 800,
+   "k": "down",
+   "nome": "Downsell",
+   "desc": "",
+   "preco": [
+    "R$ 27"
+   ],
+   "num": "Downsell 1",
+   "cta": "QUERO ESSE"
+  },
+  {
+   "id": "obg",
+   "t": "p",
+   "x": 2150,
+   "y": 520,
+   "k": "obg",
+   "nome": "Obrigado / app",
+   "desc": "",
+   "cta": "ACESSAR"
+  },
+  {
+   "id": "mail",
+   "t": "c",
+   "x": 2400,
+   "y": 520,
+   "ic": "mail",
+   "nome": "E-mails",
+   "desc": ""
+  },
+  {
+   "id": "ret",
+   "t": "c",
+   "x": 1020,
+   "y": 860,
+   "ic": "ret",
+   "nome": "Retargeting",
+   "desc": "terminou e não comprou"
+  }
+ ],
+ "setas": [
+  [
+   "fb",
+   "quiz"
+  ],
+  [
+   "ig",
+   "quiz"
+  ],
+  [
+   "quiz",
+   "cap"
+  ],
+  [
+   "cap",
+   "res"
+  ],
+  [
+   "res",
+   "ck"
+  ],
+  [
+   "ck",
+   "compra",
+   "+ R$ 37",
+   "v"
+  ],
+  [
+   "compra",
+   "up1"
+  ],
+  [
+   "up1",
+   "obg",
+   "+ R$ 47",
+   "v"
+  ],
+  [
+   "up1",
+   "down1",
+   "",
+   "n"
+  ],
+  [
+   "down1",
+   "obg",
+   "+ R$ 27",
+   "v",
+   -12
+  ],
+  [
+   "down1",
+   "obg",
+   "",
+   "n",
+   12
+  ],
+  [
+   "obg",
+   "mail"
+  ],
+  [
+   "res",
+   "ret",
+   "",
+   "n"
+  ],
+  [
+   "ret",
+   "res",
+   "volta",
+   "d"
+  ]
+ ]
+}

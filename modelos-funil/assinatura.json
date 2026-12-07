@@ -1,0 +1,195 @@
+{
+ "id": "modelo-assinatura",
+ "titulo": "Funil de assinatura (clube / continuidade)",
+ "sobretitulo": "Modelo de funil · Funnel Sales",
+ "subtitulo": "Primeiro mês barato ou grátis → cobrança recorrente → retenção com entregas mensais.",
+ "cor": "#4F7CFF",
+ "cor_escura": "#1B3A99",
+ "largura": 2300,
+ "altura": 950,
+ "kpis": [
+  [
+   "Entrada",
+   "1º mês R$ 1 a 9,90"
+  ],
+  [
+   "Retenção",
+   "meses médios × mensalidade"
+  ],
+  [
+   "LTV",
+   "é o número que importa"
+  ]
+ ],
+ "rodape": "Modelo genérico. Preços e taxas são exemplos de mercado, não promessa: troque pelos números do seu produto.",
+ "etapas": [
+  {
+   "id": "fb",
+   "t": "c",
+   "x": 150,
+   "y": 440,
+   "ic": "fb",
+   "nome": "Anúncio",
+   "desc": ""
+  },
+  {
+   "id": "ig",
+   "t": "c",
+   "x": 150,
+   "y": 690,
+   "ic": "ig",
+   "nome": "Orgânico",
+   "desc": ""
+  },
+  {
+   "id": "lp",
+   "t": "p",
+   "x": 430,
+   "y": 520,
+   "k": "lp",
+   "nome": "Página do clube",
+   "desc": "o que chega todo mês",
+   "preco": [
+    "1º mês R$ 9,90"
+   ],
+   "cta": "QUERO ENTRAR",
+   "rosa": 1
+  },
+  {
+   "id": "ck",
+   "t": "p",
+   "x": 720,
+   "y": 520,
+   "k": "ck",
+   "nome": "Checkout recorrente",
+   "desc": "cartão",
+   "preco": [
+    "R$ 47/mês"
+   ],
+   "cta": "PAGAR"
+  },
+  {
+   "id": "compra",
+   "t": "a",
+   "x": 960,
+   "y": 520,
+   "ic": "din",
+   "c": "#20B26B",
+   "nome": "Assinou"
+  },
+  {
+   "id": "up",
+   "t": "p",
+   "x": 1220,
+   "y": 420,
+   "k": "up",
+   "nome": "Plano anual",
+   "desc": "2 meses grátis",
+   "preco": [
+    "R$ 470/ano"
+   ],
+   "num": "Upsell",
+   "cta": "SIM, QUERO"
+  },
+  {
+   "id": "mem",
+   "t": "p",
+   "x": 1500,
+   "y": 520,
+   "k": "mem",
+   "nome": "Área do clube",
+   "desc": "entrega do mês",
+   "cta": "ENTRAR"
+  },
+  {
+   "id": "mail",
+   "t": "c",
+   "x": 1780,
+   "y": 360,
+   "ic": "mail",
+   "nome": "Rotina mensal",
+   "desc": "novidade + desafio do mês"
+  },
+  {
+   "id": "canc",
+   "t": "c",
+   "x": 1780,
+   "y": 720,
+   "ic": "ret",
+   "nome": "Antes de cancelar",
+   "desc": "pausa, plano menor ou bônus"
+  },
+  {
+   "id": "menor",
+   "t": "p",
+   "x": 2060,
+   "y": 720,
+   "k": "down",
+   "nome": "Plano menor",
+   "desc": "",
+   "preco": [
+    "R$ 27/mês"
+   ],
+   "cta": "QUERO ESSE"
+  }
+ ],
+ "setas": [
+  [
+   "fb",
+   "lp"
+  ],
+  [
+   "ig",
+   "lp"
+  ],
+  [
+   "lp",
+   "ck"
+  ],
+  [
+   "ck",
+   "compra",
+   "+ R$ 9,90",
+   "v"
+  ],
+  [
+   "compra",
+   "up"
+  ],
+  [
+   "up",
+   "mem",
+   "+ R$ 470",
+   "v"
+  ],
+  [
+   "up",
+   "mem",
+   "",
+   "n",
+   20
+  ],
+  [
+   "mem",
+   "mail"
+  ],
+  [
+   "mem",
+   "canc",
+   "",
+   "n"
+  ],
+  [
+   "canc",
+   "menor",
+   "fica",
+   "v"
+  ],
+  [
+   "mail",
+   "mem",
+   "volta",
+   "d"
+  ]
+ ]
+}

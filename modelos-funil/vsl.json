@@ -1,0 +1,228 @@
+{
+ "id": "modelo-vsl",
+ "titulo": "Funil de VSL (carta de vendas em vídeo)",
+ "sobretitulo": "Modelo de funil · Funnel Sales",
+ "subtitulo": "Vídeo de vendas com o botão aparecendo depois do pitch → checkout → upsell → obrigado.",
+ "cor": "#4F7CFF",
+ "cor_escura": "#1B3A99",
+ "largura": 2400,
+ "altura": 1000,
+ "kpis": [
+  [
+   "Ticket",
+   "R$ 97 a 997"
+  ],
+  [
+   "Retenção",
+   "% que chega ao pitch"
+  ],
+  [
+   "Conversão",
+   "1 a 3% da página"
+  ]
+ ],
+ "rodape": "Modelo genérico. Preços e taxas são exemplos de mercado, não promessa: troque pelos números do seu produto.",
+ "etapas": [
+  {
+   "id": "fb",
+   "t": "c",
+   "x": 150,
+   "y": 440,
+   "ic": "fb",
+   "nome": "Anúncio",
+   "desc": "gancho do VSL"
+  },
+  {
+   "id": "yt",
+   "t": "c",
+   "x": 150,
+   "y": 690,
+   "ic": "ret",
+   "nome": "YouTube / retargeting",
+   "desc": ""
+  },
+  {
+   "id": "vsl",
+   "t": "p",
+   "x": 450,
+   "y": 520,
+   "k": "lp",
+   "nome": "Página do VSL",
+   "desc": "botão aparece no minuto da oferta",
+   "cta": "QUERO",
+   "rosa": 1
+  },
+  {
+   "id": "clique",
+   "t": "a",
+   "x": 680,
+   "y": 520,
+   "ic": "seta",
+   "c": "#8B5CF6",
+   "nome": "Clique"
+  },
+  {
+   "id": "ck",
+   "t": "p",
+   "x": 880,
+   "y": 520,
+   "k": "ck",
+   "nome": "Checkout",
+   "desc": "",
+   "preco": [
+    "R$ 197"
+   ],
+   "cta": "PAGAR",
+   "tag": "+ bump"
+  },
+  {
+   "id": "compra",
+   "t": "a",
+   "x": 1110,
+   "y": 520,
+   "ic": "din",
+   "c": "#20B26B",
+   "nome": "Comprou"
+  },
+  {
+   "id": "up1",
+   "t": "p",
+   "x": 1420,
+   "y": 440,
+   "k": "up",
+   "nome": "Upsell (versão completa)",
+   "desc": "",
+   "preco": [
+    "R$ 297"
+   ],
+   "num": "Upsell 1",
+   "cta": "SIM"
+  },
+  {
+   "id": "down1",
+   "t": "p",
+   "x": 1420,
+   "y": 800,
+   "k": "down",
+   "nome": "Downsell (parcelado/lite)",
+   "desc": "",
+   "preco": [
+    "R$ 147"
+   ],
+   "num": "Downsell 1",
+   "cta": "QUERO"
+  },
+  {
+   "id": "obg",
+   "t": "p",
+   "x": 1760,
+   "y": 520,
+   "k": "obg",
+   "nome": "Obrigado",
+   "desc": "",
+   "cta": "ACESSAR"
+  },
+  {
+   "id": "mem",
+   "t": "p",
+   "x": 2050,
+   "y": 360,
+   "k": "mem",
+   "nome": "Área de membros",
+   "desc": "",
+   "cta": "ENTRAR"
+  },
+  {
+   "id": "mail",
+   "t": "c",
+   "x": 2050,
+   "y": 700,
+   "ic": "mail",
+   "nome": "E-mails",
+   "desc": ""
+  },
+  {
+   "id": "ret",
+   "t": "c",
+   "x": 680,
+   "y": 860,
+   "ic": "ret",
+   "nome": "Retargeting",
+   "desc": "assistiu e não comprou"
+  }
+ ],
+ "setas": [
+  [
+   "fb",
+   "vsl"
+  ],
+  [
+   "yt",
+   "vsl"
+  ],
+  [
+   "vsl",
+   "clique"
+  ],
+  [
+   "clique",
+   "ck"
+  ],
+  [
+   "ck",
+   "compra",
+   "+ R$ 197",
+   "v"
+  ],
+  [
+   "compra",
+   "up1"
+  ],
+  [
+   "up1",
+   "obg",
+   "+ R$ 297",
+   "v"
+  ],
+  [
+   "up1",
+   "down1",
+   "",
+   "n"
+  ],
+  [
+   "down1",
+   "obg",
+   "+ R$ 147",
+   "v",
+   -12
+  ],
+  [
+   "down1",
+   "obg",
+   "",
+   "n",
+   12
+  ],
+  [
+   "obg",
+   "mem"
+  ],
+  [
+   "obg",
+   "mail"
+  ],
+  [
+   "vsl",
+   "ret",
+   "",
+   "n"
+  ],
+  [
+   "ret",
+   "vsl",
+   "volta",
+   "d"
+  ]
+ ]
+}
