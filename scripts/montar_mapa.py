@@ -97,7 +97,7 @@ def main():
         png = os.path.abspath(os.path.join(saida, 'funil.png'))
         subprocess.run([chrome, '--headless=new', '--disable-gpu', '--allow-file-access-from-files',
                         '--hide-scrollbars', '--force-device-scale-factor=2', f'--window-size={w},{h}',
-                        '--virtual-time-budget=3000', f'--screenshot={png}', pathlib.Path(destino).resolve().as_uri()],
+                        '--virtual-time-budget=3000', f'--screenshot={png}', pathlib.Path(destino).resolve().as_uri() + '#estatico'],
                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=90)
         if os.path.exists(png):
             print('imagem:', png)

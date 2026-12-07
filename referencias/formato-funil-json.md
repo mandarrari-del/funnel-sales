@@ -2,7 +2,8 @@
 
 ```json
 {
-  "id": "slug-unico",                 // chave das posições salvas no navegador
+  "id": "slug-unico",                 // nomeia as posições salvas no navegador
+  "chave": "opcional",                // usar só para manter posições de uma versão anterior do mapa
   "titulo": "Nome do produto",
   "sobretitulo": "Mapa do funil · v1",
   "subtitulo": "Oferta direta + order bump + 3 upsells...",

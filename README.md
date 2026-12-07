@@ -5,7 +5,7 @@ Pensa o funil de vendas inteiro do seu infoproduto com uma **mesa de copywriters
 - **Estratégia** (`FUNIL.md`): jornada da compradora, promessa, grande ideia, mecanismo, produto de cada etapa (2 entradas, order bump, até 3 upsells com downsell cada, recorrência) com o *porquê* de cada um, conta de valor médio e de quanto pode pagar por venda no anúncio, metas e traqueamento.
 - **Mesa de copywriters:** o funil é pensado e revisado por 10 lentes inspiradas nos métodos públicos de Russell Brunson (que comanda a estrutura do funil), Jon Benson (VSL), Eugene Schwartz, Alex Hormozi, Todd Brown, Gary Halbert, Dan Kennedy, Claude Hopkins, Stefan Georgi, Joseph Sugarman e André Chaperon.
 - **Copys** (`copys/`): anúncios, retargeting, checkout, upsells, downsells, obrigado, recuperação de Pix e e-mails, escritas por 3 copywriters em paralelo, cada um com suas lentes, e revisadas por um 4º agente; roteiro de VSL quando o funil pedir.
-- **Mapa ilustrado** (`funil-mapa/`): estilo Funnelytics, grátis, roda no navegador. Arraste as etapas para organizar, arraste o fundo para andar. Setas verdes = comprou, vermelhas = não comprou. Sai também uma imagem `funil.png` para mandar ou colar no Miro/Canva.
+- **Mapa ilustrado** (`funil-mapa/`): estilo Funnelytics, grátis, roda no navegador. Arraste as etapas para organizar, arraste o fundo para andar. Setas verdes = comprou, vermelhas = não comprou, com movimento: etapas entrando em sequência, setas se desenhando e bolinhas mostrando o fluxo das compradoras. Sai também uma imagem `funil.png` para mandar ou colar no Miro/Canva.
 
 ## Instalar (Claude Code)
 
@@ -33,7 +33,7 @@ python3 ~/.claude/skills/funnel-sales/scripts/montar_mapa.py funil-mapa/funil.js
 | `referencias/mesa-de-copywriters.md` | as 10 lentes (Brunson, Benson, Schwartz, Hormozi...) e o roteiro de VSL |
 | `referencias/raciocinio.md` | formatos de funil, escada de preços, conta, bloco de página, traqueamento |
 | `referencias/copywriters.md` | briefing e pedidos para os 3 copywriters |
-| `referencias/formato-funil-json.md` | como descrever o mapa |
+| `referencias/formato-funil-json.md` | como descrever o mapa (campo opcional `chave` mantém as posições salvas) |
 | `modelo/mapa.html` | o visual do mapa (mude aqui para todos os funis) |
 | `scripts/montar_mapa.py` | monta o mapa e a imagem |
 | `exemplos/unha-de-atelie.json` | funil completo de exemplo (curso de unhas) |

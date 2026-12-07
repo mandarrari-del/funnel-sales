@@ -104,6 +104,8 @@ Os agentes **aplicam os métodos**, não se apresentam como essas pessoas nem im
 
 Cores das setas (não use faixas de fundo para separar): **verde `v`** = comprou (pagou, "sim" de upsell/downsell, com o valor no rótulo); **vermelha `n`** = não comprou ("não, obrigada", sem rótulo); **vermelha pontilhada `nd`** = abandono que vai para recuperação (com rótulo); **rosa pontilhada `d`** = volta da recuperação; **cinza** = caminho sem decisão de compra. Do downsell saem duas setas para o próximo passo: verde com desvio -12 e vermelha com desvio 12.
 
+Movimento: as etapas entram em sequência na ordem do funil, as setas se desenham, bolinhas andam pelas setas (verdes onde comprou, vermelhas onde não comprou), as fontes de tráfego pulsam, os losangos pulsam e os botões das páginas brilham. O botão "Pausar animação" para tudo; quem tem movimento reduzido no sistema vê o mapa parado; o PNG sai parado e completo.
+
 No mapa: arrastar uma etapa a move (posição salva no navegador); arrastar o fundo anda pelo mapa; "Voltar ao original" desfaz.
 
 ## 9. Entrega
