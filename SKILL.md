@@ -1,16 +1,19 @@
 ---
 name: funnel-sales
-description: Pensa o funil de vendas inteiro de um infoproduto com uma mesa de copywriters (lentes inspiradas em Russell Brunson, Jon Benson, Eugene Schwartz, Alex Hormozi, Todd Brown, Gary Halbert, Dan Kennedy e outros): jornada da compradora, promessa, mecanismo, produto de cada etapa (entradas, order bump, até 3 upsells com downsell, recorrência) com o porquê de cada um, conta de valor médio e CPA de equilíbrio, página por página, VSL quando couber, copys de todas as etapas com copywriters em paralelo e um mapa ilustrado e arrastável estilo Funnelytics (setas verde = comprou, vermelha = não comprou) + PNG. Ative em "funnel sales", "monta o funil", "desenha o funil", "funil de vendas", "mapa do funil", "funil com upsell e downsell", "estilo funnelytics", "funil do Russell Brunson", "VSL do Jon Benson", "/funnel-sales".
+description: Pensa o funil de vendas inteiro de um infoproduto com uma equipe de 22 copywriters + Copy Chief (agentes do copy-squad: Russell Brunson, Jon Benson, Eugene Schwartz, Todd Brown, Dan Kennedy, Gary Halbert, Gary Bencivenga, Claude Hopkins, André Chaperon e outros) que pensa, escreve e revisa: jornada da compradora, promessa, mecanismo, produto de cada etapa (entradas, order bump, até 3 upsells com downsell, recorrência) com o porquê de cada um, conta de valor médio e CPA de equilíbrio, página por página, VSL quando couber, copys de todas as etapas com os copywriters em paralelo e auditoria Hopkins e um mapa ilustrado e arrastável estilo Funnelytics (setas verde = comprou, vermelha = não comprou) + PNG. Ative em "funnel sales", "monta o funil", "desenha o funil", "funil de vendas", "mapa do funil", "funil com upsell e downsell", "estilo funnelytics", "funil do Russell Brunson", "VSL do Jon Benson", "/funnel-sales".
 ---
 
 # Funnel Sales
 
-Do produto ao mapa pronto para mostrar. O valor da skill está no raciocínio das etapas 2 a 4 (fórmula secreta → jornada → produtos), pensado com a mesa de copywriters; o mapa só ilustra o que foi pensado. A saída fica numa pasta do projeto:
+Do produto ao mapa pronto para mostrar. O valor da skill está no raciocínio das etapas 2 a 4 (fórmula secreta → jornada → produtos), pensado pela equipe de copywriters em `squad-copy/` (você faz o papel de Copy Chief); o mapa só ilustra o que foi pensado.
+
+**Leia `referencias/squad-no-funil.md` antes de começar:** ele diz qual copywriter entra em cada etapa, em 3 rodadas (pensar → escrever → revisar), com o prompt pronto. A saída fica numa pasta do projeto:
 
 ```
 <projeto>/FUNIL.md                 estratégia completa
 <projeto>/copys/00-BRIEFING.md     base comum dos copywriters
-<projeto>/copys/01..04-*.md        copys de todas as etapas (04 = VSL, se houver)
+<projeto>/mesa/1..4-*.md           o que cada copywriter recomendou (rodada 1)
+<projeto>/copys/01..05-*.md        copys de todas as etapas (04 = VSL, se houver)
 <projeto>/funil-mapa/funil.json    dados do mapa
 <projeto>/funil-mapa/index.html    mapa arrastável
 <projeto>/funil-mapa/funil.png     imagem em alta resolução
@@ -33,13 +36,13 @@ Se preço e tráfego brigam (ticket alto com checkout direto em tráfego frio), 
 
 ## 2. Fórmula secreta e formato (lente Russell Brunson)
 
-Leia `referencias/mesa-de-copywriters.md` (a mesa inteira) antes desta etapa. Responda a **fórmula secreta**: quem é o cliente dos sonhos, onde ele já está, qual isca o atrai e qual resultado você entrega em cada degrau. Depois escolha o **tipo de funil** pela tabela 6.10 da lente Brunson, conferindo com a tabela abaixo.
+Lance a **rodada 1 (pensar)** de `squad-no-funil.md`: Schwartz (diagnóstico), Brunson (estrutura), Todd Brown + Benson (ideia e mecanismo), Kennedy + Sugarman (ofertas), em paralelo. Enquanto trabalham, leia `referencias/mesa-de-copywriters.md` (resumo rápido das lentes). Com as respostas, feche a **fórmula secreta**: quem é o cliente dos sonhos, onde ele já está, qual isca o atrai e qual resultado você entrega em cada degrau. Depois escolha o **tipo de funil** pela tabela 6.10 da lente Brunson, conferindo com a tabela abaixo.
 
 Escolha um e adapte; não invente formato novo para oferta comum. Low ticket com tráfego frio = **oferta direta + order bump + upsells pós-compra**. Detalhes em `referencias/raciocinio.md` (tabela de formatos).
 
 ## 3. Jornada da compradora, virada e mecanismo
 
-**Leia `referencias/pensar-produtos.md` inteiro antes desta etapa. Ele é o coração da skill.**
+**Leia `referencias/pensar-produtos.md` inteiro antes desta etapa. Ele é o coração da skill.** Use as respostas da rodada 1 (`mesa/1-diagnostico.md` e `mesa/3-ideia-e-mecanismo.md`).
 
 1. Escreva a **jornada em 6 momentos**: dor de hoje, o que já tentou, primeiro resultado, resultado completo, o que trava logo depois e o próximo sonho. Cada momento vira uma etapa ou um produto.
 2. **Virada:** as 3 causas reais de ter falhado antes + uma frase que tira a culpa dela ("o problema nunca foi a sua mão").
@@ -51,7 +54,7 @@ Escolha um e adapte; não invente formato novo para oferta comum. Low ticket com
 
 ## 4. Os produtos de cada etapa e a escada de preços
 
-Crie um produto de cada vez, na ordem da jornada, passando cada um pelas **5 perguntas** de `pensar-produtos.md`: ela quer isso agora? complementa ou compete? dá para explicar em uma frase? o preço cabe no impulso? dá para entregar de verdade?
+Partindo de `mesa/2-estrutura.md` (Brunson) e `mesa/4-ofertas.md` (Kennedy e Sugarman), crie um produto de cada vez, na ordem da jornada, passando cada um pelas **5 perguntas** de `pensar-produtos.md`: ela quer isso agora? complementa ou compete? dá para explicar em uma frase? o preço cabe no impulso? dá para entregar de verdade?
 
 - **Entrada A** = primeiro resultado (impulso). **Entrada B** = resultado completo + bônus que ajudam a usar (âncora, cerca de 2x A).
 - **Order bump** = ferramenta para aplicar o que comprou; serve para A e B; nunca o tema do upsell.
@@ -65,7 +68,7 @@ Passe a oferta de entrada B pela **equação de valor (Hormozi)**: liste os obst
 
 Faça o **teste da história**: leia a escada como uma frase ("ela começa com ___, logo leva ___, então ___..."). O degrau que não continua a frase sai ou muda de lugar.
 
-Na tabela da escada, preencha em toda linha: degrau · produto · preço · promessa · o que entrega · **por que combina**. Regras de upsell (de `post-purchase-upsell-flow`): uma oferta por tela; "Não, obrigada" honesto; downsell só para quem recusou; aceitando ou não o downsell, a pessoa segue para o próximo upsell. Avise que 3 upsells em ticket baixo cansam: ligar o 1 primeiro. Marque como **[confirmar]** tudo o que você sugeriu.
+Registre também a tabela **Copywriter · Recomendou · Decisão · Por quê**. Na tabela da escada, preencha em toda linha: degrau · produto · preço · promessa · o que entrega · **por que combina**. Regras de upsell (de `post-purchase-upsell-flow`): uma oferta por tela; "Não, obrigada" honesto; downsell só para quem recusou; aceitando ou não o downsell, a pessoa segue para o próximo upsell. Avise que 3 upsells em ticket baixo cansam: ligar o 1 primeiro. Marque como **[confirmar]** tudo o que você sugeriu.
 
 ## 5. A conta
 
@@ -73,24 +76,21 @@ Tabela de suposições (escolha entre os planos, aceite do bump, de cada upsell 
 
 ## 6. Página por página (e VSL quando couber)
 
-Decida com a lente **Jon Benson** se a página de vendas vira VSL (vídeo de texto narrado) ou página escrita: público frio, produto de R$ 47 para cima ou mecanismo que precisa ser explicado pedem VSL; impulso barato com público que já quer a solução pode ser só página. Se for VSL, escreva o roteiro com os 12 blocos da lente Benson em `copys/04-vsl.md`. Cada peça precisa ter **gancho, história e oferta**.
+Decida com a resposta do **Jon Benson** na rodada 1 se a página de vendas vira VSL (vídeo de texto narrado) ou página escrita: público frio, produto de R$ 47 para cima ou mecanismo que precisa ser explicado pedem VSL; impulso barato com público que já quer a solução pode ser só página. Se for VSL, ele é escrito na rodada 2 (`jon-benson` + `stefan-georgi`, tarefa `write-vsl-script.md`) em `copys/04-vsl.md`. Cada peça precisa ter **gancho, história e oferta**.
 
 Para cada etapa: objetivo (uma ação), quem chega, topo (título/subtítulo/botão), seções em ordem, objeções e onde respondem, prova honesta, campos, saída se não converter, meta. Metas de referência: página → checkout 5 a 15%; checkout → compra 30 a 60%; bump 20 a 30%; upsell 10 a 30%; downsell 10 a 20%.
 
 Depois: **traqueamento que bloqueia o lançamento** (evento por etapa, clid repassado, compra pelo servidor com valor, um teste A/B definido) e **ordem de construção** (checkout antes da página). Escreva tudo em `FUNIL.md`, terminando com "Para você confirmar".
 
-## 7. Copys com a mesa de copywriters (agentes em paralelo)
+## 7. Copys: rodadas 2 (escrever) e 3 (revisar) da equipe
 
-1. Escreva `copys/00-BRIEFING.md` com o modelo de `referencias/copywriters.md`, incluindo a fórmula secreta, as 3 falsas crenças, os mecanismos e a pilha.
-2. Lance **3 agentes general-purpose em paralelo, em segundo plano**, com os prompts de `referencias/copywriters.md`. Cada um recebe as lentes que mais servem à parte dele, por nome e com as perguntas da lente em `mesa-de-copywriters.md`:
-   - (1) **anúncios + retargeting:** Brunson (gancho, história e oferta; Dream 100), Schwartz (consciência), Halbert (tom de carta pessoal).
-   - (2) **página A/B + bump + upsells/downsells + obrigado (+ VSL se houver):** Benson (VSL e oferta empilhada), Hormozi (valor e bônus), Brunson (pilha e upsell de uma vez), Sugarman (leitura que escorrega).
-   - (3) **recuperação + e-mails + recorrência:** Kennedy (follow-up), Brunson e Chaperon (e-mails em série), Hopkins (especificidade).
+1. Escreva `copys/00-BRIEFING.md` com o modelo de `referencias/copywriters.md`, com tudo o que a rodada 1 decidiu (fórmula secreta, 3 falsas crenças, mecanismos, produtos, pilha).
+2. **Rodada 2:** lance em paralelo os copywriters da tabela de `squad-no-funil.md`: anúncios (Brunson + Frank Kern), página (Halbert + Bencivenga), VSL se houver (Benson + Georgi), checkout/upsells/obrigado (Brunson + Kennedy), recuperação e e-mails (Chaperon + Settle + EPIC do Benson).
 3. Enquanto escrevem, faça o mapa (etapa 8).
-4. Quando voltarem, lance o **4º agente, revisor da mesa**. Ele lê o `FUNIL.md` e as copys, passa as 10 lentes e devolve a tabela **Lente · Problema · Mudança sugerida**. Aplique o que melhora sem quebrar as regras e registre as decisões no `FUNIL.md`.
-5. Confira: sem travessão "—", sem promessa de renda, sem depoimento inventado, sem escassez falsa, "não" honesto. Liste os espaços em aberto.
+4. **Rodada 3:** Hopkins (auditoria, mínimo 85/100), Sugarman (30 gatilhos, mínimo 80%) e Copy Chief (consistência entre as peças). Aplique as correções; quem ficou abaixo da nota refaz uma vez.
+5. Confira você mesmo: sem travessão "—", sem promessa de renda, sem depoimento inventado, sem escassez falsa, "não" honesto. Liste os espaços em aberto.
 
-Os agentes **aplicam os métodos**, não se apresentam como essas pessoas nem imitam textos delas.
+Se o usuário pedir algo mais leve, use a versão enxuta do fim de `squad-no-funil.md`. Se a pasta `squad-copy/` não existir, use os prompts de `referencias/copywriters.md` com as lentes de `mesa-de-copywriters.md`.
 
 ## 8. O mapa ilustrado
 

@@ -3,7 +3,7 @@
 Pensa o funil de vendas inteiro do seu infoproduto com uma **mesa de copywriters** e entrega tudo pronto:
 
 - **Estratégia** (`FUNIL.md`): jornada da compradora, promessa, grande ideia, mecanismo, produto de cada etapa (2 entradas, order bump, até 3 upsells com downsell cada, recorrência) com o *porquê* de cada um, conta de valor médio e de quanto pode pagar por venda no anúncio, metas e traqueamento.
-- **Mesa de copywriters:** o funil é pensado e revisado por 10 lentes inspiradas nos métodos públicos de Russell Brunson (que comanda a estrutura do funil), Jon Benson (VSL), Eugene Schwartz, Alex Hormozi, Todd Brown, Gary Halbert, Dan Kennedy, Claude Hopkins, Stefan Georgi, Joseph Sugarman e André Chaperon.
+- **Equipe de 22 copywriters + Copy Chief** (pasta `squad-copy/`, o copy-squad da Synkra AIOS, licença MIT): o funil é **pensado** (Eugene Schwartz diagnostica, Russell Brunson desenha a estrutura e a escada, Todd Brown e Jon Benson criam a ideia e o mecanismo, Dan Kennedy e Joe Sugarman montam as ofertas), **escrito** (Brunson e Frank Kern nos anúncios, Gary Halbert e Gary Bencivenga na página, Jon Benson e Stefan Georgi no VSL, André Chaperon e Ben Settle nos e-mails) e **revisado** (auditoria Claude Hopkins, 30 gatilhos de Sugarman). Tem também um resumo rápido em 10 lentes.
 - **Copys** (`copys/`): anúncios, retargeting, checkout, upsells, downsells, obrigado, recuperação de Pix e e-mails, escritas por 3 copywriters em paralelo, cada um com suas lentes, e revisadas por um 4º agente; roteiro de VSL quando o funil pedir.
 - **Mapa ilustrado** (`funil-mapa/`): estilo Funnelytics, grátis, roda no navegador. Arraste as etapas para organizar, arraste o fundo para andar. Setas verdes = comprou, vermelhas = não comprou, com movimento: etapas entrando em sequência, setas se desenhando e bolinhas mostrando o fluxo das compradoras. Sai também uma imagem `funil.png` para mandar ou colar no Miro/Canva.
 
@@ -30,6 +30,8 @@ python3 ~/.claude/skills/funnel-sales/scripts/montar_mapa.py funil-mapa/funil.js
 |---|---|
 | `SKILL.md` | o passo a passo que o Claude segue |
 | `referencias/pensar-produtos.md` | o raciocínio para criar o produto de cada etapa |
+| `squad-copy/` | os 22 copywriters + Copy Chief, tarefas, frameworks e checklist (MIT, Synkra AIOS) |
+| `referencias/squad-no-funil.md` | qual copywriter entra em cada etapa, em 3 rodadas, com o prompt pronto |
 | `referencias/mesa-de-copywriters.md` | as 10 lentes (Brunson, Benson, Schwartz, Hormozi...) e o roteiro de VSL |
 | `referencias/raciocinio.md` | formatos de funil, escada de preços, conta, bloco de página, traqueamento |
 | `referencias/copywriters.md` | briefing e pedidos para os 3 copywriters |
@@ -44,4 +46,4 @@ Sem promessa de renda, cura ou resultado garantido; sem depoimento ou número de
 
 ## Aviso sobre os nomes
 
-Os copywriters citados não têm relação com esta skill e não a endossam. A mesa resume, com palavras próprias, ideias que eles tornaram públicas em livros, cursos e palestras. A skill não imita a voz deles e não copia seus textos.
+Os copywriters citados não têm relação com esta skill e não a endossam. A pasta `squad-copy/` é o copy-squad da Synkra AIOS, redistribuído sob a licença MIT (ver `squad-copy/LICENSE`). A mesa resume, com palavras próprias, ideias que eles tornaram públicas em livros, cursos e palestras. A skill não imita a voz deles e não copia seus textos.
