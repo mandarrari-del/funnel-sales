@@ -94,7 +94,7 @@ Se o usuário pedir algo mais leve, use a versão enxuta do fim de `squad-no-fun
 
 ## 8. O mapa ilustrado
 
-1. Escreva `funil-mapa/funil.json` seguindo `referencias/formato-funil-json.md` (exemplo completo em `exemplos/unha-de-atelie.json`). Use as fotos da página do projeto em `img` quando houver (caminho relativo à pasta `funil-mapa/`).
+1. Escreva `funil-mapa/funil.json` seguindo `referencias/formato-funil-json.md` (exemplo completo em `modelos-funil/exemplo-unha-de-atelie.json`). Use as fotos da página do projeto em `img` quando houver (caminho relativo à pasta `funil-mapa/`).
 2. Rode:
    ```bash
    python3 <pasta-desta-skill>/scripts/montar_mapa.py <projeto>/funil-mapa/funil.json <projeto>/funil-mapa --abrir

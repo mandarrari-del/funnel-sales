@@ -27,7 +27,7 @@ Use o modelo como ponto de partida na etapa 2 da skill: copie o JSON para o proj
 
 **1. Isca digital.** Anúncio → página de captura → obrigado com a isca (e uma oferta relâmpago barata) → 5 e-mails em formato de novela (história, virada, prova, oferta, prazo) → página de vendas. Meta: 20 a 40% de captura. O anúncio promete a isca, nunca o produto.
 
-**2. Oferta de entrada (tripwire).** Produto barato que paga o anúncio, mais order bump e até 3 upsells de um clique, cada um com seu downsell. Meta: valor médio ≥ CPA. É o formato padrão da skill para low ticket (ver o exemplo `exemplos/unha-de-atelie.json`).
+**2. Oferta de entrada (tripwire).** Produto barato que paga o anúncio, mais order bump e até 3 upsells de um clique, cada um com seu downsell. Meta: valor médio ≥ CPA. É o formato padrão da skill para low ticket (ver o exemplo `modelos-funil/exemplo-unha-de-atelie.json`).
 
 **3. Livro grátis + frete.** O livro físico sai por "só o frete", ou o e-book por R$ 7 a 17. O bump é o audiolivro ou um resumo, e o lucro vem do curso em vídeo e do clube. No obrigado: prazo de entrega e um bônus digital, para a pessoa não esfriar enquanto o livro chega.
 
