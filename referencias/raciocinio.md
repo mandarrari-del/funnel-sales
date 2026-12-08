@@ -37,7 +37,19 @@ média da entrada = %A × preço A + %B × preço B
 CPA de equilíbrio = valor médio − taxas da plataforma (Pix e cartão têm taxas diferentes; use as da plataforma escolhida)
 ```
 
-Suposições de referência: 60/40 entre B e A; bump 25%; upsell 1 15%; upsells 2 e 3 8 a 10%; downsells 10 a 15%. Escreva a tabela de suposições e peça para trocar pelos números reais na primeira semana.
+Suposições de referência: 60/40 entre B e A; bump 25%; upsell 1 15%; upsells 2 e 3 8 a 10%; downsells 10 a 15%. **No tripwire use a meta abaixo.**
+
+### Meta do tripwire (direção do Felipe)
+
+| Etapa | Ticket | Conversão mínima |
+|---|---|---|
+| Front (entrada) | R$ 19,90 | o que o CPA pedir |
+| **Upsell 1** | **no mínimo R$ 39,99** | **40% de quem comprou o front** |
+| Upsell 2, 3 e downsells | acima do anterior no ticket | a conversão vai caindo etapa a etapa (abaixo dos 40% do upsell 1) |
+
+- Todas as etapas são metrificáveis: meça a conversão de cada uma separada.
+- Upsell 1 abaixo de 40% é o primeiro lugar a mexer (oferta, preço ou copy da página), antes de ligar os upsells 2 e 3.
+- Não existe regra exata: o número certo depende do CPA da campanha e varia de estrutura para estrutura. Use como meta de partida e troque pelos números reais. Escreva a tabela de suposições e peça para trocar pelos números reais na primeira semana.
 
 ## Bloco de página (preencher para cada etapa)
 

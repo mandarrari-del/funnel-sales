@@ -9,16 +9,16 @@
  "altura": 1120,
  "kpis": [
   [
-   "Entrada",
-   "R$ 9,90 a 37"
+   "Front",
+   "R$ 19,90"
   ],
   [
-   "Aceite dos upsells",
-   "10 a 30% cada"
+   "Upsell 1",
+   "≥ R$ 39,99 · meta 40%"
   ],
   [
-   "Objetivo",
-   "valor médio ≥ CPA"
+   "Depois",
+   "conversão vai caindo"
   ]
  ],
  "rodape": "Modelo genérico. Preços e taxas são exemplos de mercado, não promessa: troque pelos números do seu produto.",

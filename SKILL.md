@@ -78,7 +78,7 @@ Tabela de suposições (escolha entre os planos, aceite do bump, de cada upsell 
 
 Decida com a resposta do **Jon Benson** na rodada 1 se a página de vendas vira VSL (vídeo de texto narrado) ou página escrita: público frio, produto de R$ 47 para cima ou mecanismo que precisa ser explicado pedem VSL; impulso barato com público que já quer a solução pode ser só página. Se for VSL, ele é escrito na rodada 2 (`jon-benson` + `stefan-georgi`, tarefa `write-vsl-script.md`) em `copys/04-vsl.md`. Cada peça precisa ter **gancho, história e oferta**.
 
-Para cada etapa: objetivo (uma ação), quem chega, topo (título/subtítulo/botão), seções em ordem, objeções e onde respondem, prova honesta, campos, saída se não converter, meta. Metas de referência: página → checkout 5 a 15%; checkout → compra 30 a 60%; bump 20 a 30%; upsell 10 a 30%; downsell 10 a 20%.
+Para cada etapa: objetivo (uma ação), quem chega, topo (título/subtítulo/botão), seções em ordem, objeções e onde respondem, prova honesta, campos, saída se não converter, meta. Metas de referência: página → checkout 5 a 15%; checkout → compra 30 a 60%; bump 20 a 30%; upsell 10 a 30%; downsell 10 a 20%. **Tripwire:** front R$ 19,90 e upsell 1 de no mínimo R$ 39,99 com meta de 40% de conversão; as etapas seguintes vão caindo (depende do CPA, ver `referencias/raciocinio.md`).
 
 Depois: **traqueamento que bloqueia o lançamento** (evento por etapa, clid repassado, compra pelo servidor com valor, um teste A/B definido) e **ordem de construção** (checkout antes da página). Escreva tudo em `FUNIL.md`, terminando com "Para você confirmar".
 

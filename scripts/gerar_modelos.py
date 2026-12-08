@@ -60,7 +60,7 @@ for n, (x, (nu, pu, nd, pd)) in enumerate(zip(xs, ups), 1):
 M['oferta-de-entrada'] = dict(
     titulo='Funil de oferta de entrada (tripwire)', subtitulo='Produto barato que paga o anúncio + order bump + 3 upsells de um clique, cada um com seu downsell.',
     largura=2900, altura=1120,
-    kpis=[['Entrada', 'R$ 9,90 a 37'], ['Aceite dos upsells', '10 a 30% cada'], ['Objetivo', 'valor médio ≥ CPA']],
+    kpis=[['Front', 'R$ 19,90'], ['Upsell 1', '≥ R$ 39,99 · meta 40%'], ['Depois', 'conversão vai caindo']],
     etapas=[C('fb', 150, 440, 'fb', 'Anúncio', 'público frio'), C('ig', 150, 690, 'ig', 'Orgânico'),
             P('lp', 420, 520, 'lp', 'Página de vendas', 'resultado rápido e específico', preco=['R$ 19,90'], cta='QUERO AGORA', rosa=1),
             A('clique', 630, 520, 'Clique'), P('ck', 830, 520, 'ck', 'Checkout', 'Pix e cartão', preco=['R$ 19,90'], tag='+ bump R$ 9,90'),

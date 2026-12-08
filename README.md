@@ -13,6 +13,7 @@ As mais novas ficam em cima. Histórico completo em [NOVIDADES.md](NOVIDADES.md)
 
 | Data | O que chegou | Onde |
 |---|---|---|
+| 08/12/2026 | **Meta do tripwire:** front R$ 19,90 → upsell 1 de no mínimo R$ 39,99 com 40% de conversão; as etapas seguintes vão caindo (depende do CPA) | [raciocínio](referencias/raciocinio.md) · [mapa-modelo](modelos-funil/oferta-de-entrada/index.html) |
 | 07/12/2026 | **10 funis clássicos estilo ClickFunnels** (isca digital, oferta de entrada, livro grátis + frete, VSL, webinário, lançamento, desafio, aplicação, quiz e assinatura), cada um com mapa animado pronto | [guia](referencias/funis-clickfunnels.md) · [mapas](modelos-funil/) |
 | 07/12/2026 | **Equipe de 22 copywriters + Copy Chief** (Brunson, Benson, Schwartz, Halbert, Hopkins e outros) pensando, escrevendo e revisando o funil em 3 rodadas | [como trabalham](referencias/squad-no-funil.md) · [agentes](squad-copy/agents/) |
 | 07/12/2026 | Mapa com movimento: etapas entrando em sequência, setas que se desenham e bolinhas de fluxo | [modelo do mapa](modelo/mapa.html) |

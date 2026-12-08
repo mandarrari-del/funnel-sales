@@ -55,6 +55,7 @@ Para cada degrau, responda as 5 perguntas abaixo. Se alguma resposta for "não",
 - **O próximo passo natural** (momento 5): "você vai aprender a fazer; agora aprenda a ___".
 - Muda o tipo de resultado (fazer → atender), não o tamanho do mesmo resultado.
 - É o upsell mais forte: vale mais testar bem este do que ter três fracos.
+- **No tripwire:** front de R$ 19,90 → upsell 1 de no mínimo R$ 39,99, com meta de 40% de conversão. Abaixo disso, arrume o upsell 1 antes de ligar o 2 e o 3.
 
 ### Downsell de cada upsell (só para quem disse não)
 - **O mesmo benefício, menor:** a parte mais desejada do upsell sozinha (a calculadora de preço, os modelos, uma técnica só).
